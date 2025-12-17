@@ -3,14 +3,15 @@ import java.util.List;
 
 public class TaskResponse {
     private List<String>executionOrder;
-    public TaskResponse(){
-        public TaskResponse(List<String>executionOrder){
+    public TaskResponse() {
+    }
+        public TaskResponse(List<String> executionOrder){
             this.executionOrder = executionOrder;
         }
-        public List<String>getexecutionOrder(){
+        public List<String>getExecutionOrder(){
             return executionOrder;
         }
-        public void SetexecutionOrder(List<String>executionOrder){
+        public void setExecutionOrder(List<String> executionOrder){
             this.executionOrder=executionOrder;
         }
     }
