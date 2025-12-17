@@ -5,14 +5,15 @@ public class Task {
     private String id;
     private List<String> dependsOn;
     public Task(){
+    }
         public Task(String id, List<String> dependsOn){
             this.id = id;
             this.dependsOn = dependsOn;
         }
-        public String get id(){
+        public String getId(){
             return id;
         }
-        public void set id(String id){
+        public void setId(String id){
             this.id = id;
         }
         public List<String> getDependsOn(){
