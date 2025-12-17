@@ -1,6 +1,6 @@
 package com.example.taskresolver.service;
 
-import com.example.taskresolver.Task;
+import com.example.taskresolver.model.Task;
 import org.springframework.stereotype.Service;
 import java.util.ArrayList;
 import java.util.HashMap;
